@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=RushManager
+Comment=Minimal process manager — Rust + egui
+Exec=rushmanager
+Icon=utilities-system-monitor
+Terminal=false
+Type=Application
+Categories=System;Monitor;
+Keywords=process;manager;monitor;htop;

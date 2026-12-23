@@ -1,0 +1,5 @@
+/target
+/pkg
+*.tar.gz
+*.pkg.tar.zst
+/src/rushmanager-*/
