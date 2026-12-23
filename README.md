@@ -1,5 +1,7 @@
 # rushmanager
 
+> **Status: Advanced development** — tahap pengembangan lanjut, fitur inti sudah jalan dan terus disempurnakan.
+
 Process manager GUI minimalis untuk Linux, ditulis pakai **Rust** + **egui/eframe**. Data proses diambil langsung dari `/proc` dan `/etc/passwd`, log sistem dari `journalctl` di background thread.
 
 ## Fitur
